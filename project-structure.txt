@@ -1,0 +1,15 @@
+tekscope-assistant/
+│
+├── README.md
+├── requirements.txt
+├── .gitignore
+│
+├── capture_scope.py
+├── annotate_image.py
+├── scope_control.py
+├── presets.py
+│
+└── output/
+    ├── raw/
+    ├── metadata/
+    └── annotated/
